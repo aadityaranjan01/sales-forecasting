@@ -9,14 +9,15 @@ This project forecasts sales using three approaches and compares their performan
 - XGBoost
 
 ## Files
-- Sales_Forecasting_Prophet.ipynb - Prophet model
-- Sales_Forecasting_SARIMA.ipynb - SARIMA model
-- Sales_Forecasting_XGBoost.ipynb - XGBoost model
-- modelscompersion.ipynb - Model comparison
-- sales_forecasting_data.csv - Dataset
+- prophetmodel1.py - Prophet model
+- sarimamodel1.py - SARIMA model
+- xgboostmodel.py - XGBoost model
+- modelscompersion.py - Model comparison
+- salesmonthly.csv - Dataset
+- Synopsis Report.pdf - Project synopsis report
 
 ## Tech Stack
-Python, Pandas, NumPy, Prophet, Statsmodels (SARIMA), XGBoost, Jupyter Notebook
+Python, Pandas, NumPy, Prophet, Statsmodels (SARIMA), XGBoost, Python scripts
 
 ## Skills Demonstrated
 Data preprocessing, time-series analysis, forecasting, model evaluation and comparison.
